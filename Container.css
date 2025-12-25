@@ -1,0 +1,27 @@
+.container{
+    text-align: center;
+    padding: 4em 0;
+    background-color: var(--azul-claro);
+    margin: 3em 13em;
+}
+.container__titulo{
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--vermelho);
+}
+.container__texto{
+    font-size: 36px;
+    font-weight: 500;
+}
+.container__paragrafo{
+    font-size: 16px;
+    font-weight: 500;
+}
+.container__paragrafo2{
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--cinza);
+}
+.container__div{
+    margin: 0 8em ;
+}

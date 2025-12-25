@@ -1,0 +1,25 @@
+.contratacao{
+    padding: 5em 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+}
+.contratacao__titulo{
+    background-color: var(--cinza-claro);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--vermelho);
+    border-radius: 14px;
+    padding: 8px 8px;
+}
+.contratacao__subtitulo{
+    font-size: 36px;
+    font-weight: 600;
+}
+.contratacao__paragrafo{
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--cinza);
+    padding: 0 0 4em 0;
+}

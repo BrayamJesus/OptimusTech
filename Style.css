@@ -1,0 +1,32 @@
+@import url(../Styles.css/Header.css);
+@import url(../Styles.css/Rodape.css);
+@import url(../Styles.css/Lista.css);
+@import url(../Styles.css/Contratacao.css); 
+@import url(../Styles.css/Design.css); 
+@import url(../Styles.css/Container.css);
+@import url(../Styles.css/Repeat.css);
+
+
+:root{
+    --branco: #ffffff;
+    --vermelho: #8E2424;
+    --cinza: #667085;
+    --cinza-claro: #d0d4dd;
+    --azul-claro: #eef1f2;
+    --cinza-bebe: #98a2b3;
+    --fundo-azul: #f7fafa;
+    --borda: #eaecf0;
+    --fonte-principal: inter;
+
+.body{
+        font-family: var(--fonte-principal);
+    }
+
+}
+
+
+.cabecalho{
+ font-family: var(--fonte-principal);
+}
+
+ 

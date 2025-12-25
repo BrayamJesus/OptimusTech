@@ -1,0 +1,40 @@
+.design{
+    text-align: center;
+    padding-right: 25em;
+}
+.design__h3-1{
+    padding-right: 8em;
+}
+.design__p{
+    padding-left: 5.7em;
+    color: var(--cinza);
+    font-size: 16px;
+    font-weight: 500;
+}
+.design__h3-3{
+    padding-right: 2.5em;
+}
+.desenvolvimento{
+    text-align: center;
+    padding-right: 25em;
+}
+.design__titulo{
+    font-size: 18px;
+    font-weight: 500;
+    }
+.section{
+    font-size: 20px;
+    font-weight: 500;
+}
+.design__h3-1-1{
+    padding-left: 2.4em;
+}
+.design__h3--3{
+    padding-left: 4.5em;
+}
+.design__h3--1{
+    padding-left: 1.7em;
+}
+.div{
+    padding: 1.5em 0;
+}

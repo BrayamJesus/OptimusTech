@@ -1,0 +1,18 @@
+.repeat{
+    text-align: center;
+    padding: 6em 24em;
+}
+.repeat__titulo{
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--vermelho);
+}
+.repeat__questao{
+    font-size: 48px;
+    font-weight: 600;
+}
+.repeat__resposta{
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--cinza);
+}

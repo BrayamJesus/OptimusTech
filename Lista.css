@@ -1,0 +1,48 @@
+.lista{
+    display: flex;
+    margin: 0 10em;
+    font-family: var(--fonte-principal);
+    text-align: center;
+    margin: 0 3em;
+    padding-left: 4em;
+    padding: 0 7em;
+}
+.lista__titulo{
+    color: var(--vermelho);
+    font-size: 60px;
+    font-weight: 600;
+    margin: auto;
+}
+.lista__subtitulo{
+    font-size: 18px;
+    font-weight: 500;
+    
+}
+.lista__paragrafo{
+    color: var(--cinza);
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0 2em 0 0;
+}
+.lista__div1{
+ text-align: left;
+ margin: 0 5em 1em 0;
+}
+
+.lista__div2{
+ text-align: left;
+}
+
+.lista__div3{
+ text-align: left;
+}
+
+.lista__div4{
+ text-align: left;
+}
+.design__titulo{
+    border: 1px solid var(--borda);
+    border-radius: 30px 30px;
+    margin: 2em 20em 0 20em;
+    padding-left: 20em;
+}

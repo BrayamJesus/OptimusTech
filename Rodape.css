@@ -1,0 +1,33 @@
+.rodape{
+    text-align: center;
+    background-color: var(--fundo-azul);
+    padding: 5em;
+    margin: 0 13em;
+}
+.rodape__titulo{
+    font-size: 36px;
+    font-weight: 600;
+}
+.rodape__paragrafo{
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--cinza);
+}
+.rodape__final{
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--cinza-bebe);
+}
+.rodape__botao{
+    border-radius: 5px;
+    padding: 0.6em;
+    margin: 1em 31em;
+    background-color: var(--vermelho);
+    color: var(--branco);
+    font-size: 16px;
+    font-weight: 500;
+}
+.rodape__email{
+   padding: 0.7em 4em;
+   border-radius: solid;
+}

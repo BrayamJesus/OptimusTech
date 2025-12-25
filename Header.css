@@ -1,0 +1,30 @@
+.span1{
+    width: 24px;
+    height: 24px;
+    background-color: var(--branco);
+    display: inline-block;
+}
+.cabecalho__div0{
+    display: flex;
+    justify-content: space-between;
+    padding: 1em 4em;
+}
+.cabecalho__texto{
+    padding: 0 1em;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    color: var(--cinza);
+}
+.cabecalho__texto-cadastro{
+    background-color: var(--vermelho);
+    border-radius: 5px;
+    text-decoration: none;
+    padding: 8px 8px;
+    color: var(--branco);
+}
+.cabecalho__texto-titulo{
+    font-weight: 500;
+    font-size: 18px;
+    text-decoration: none;
+}
